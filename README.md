@@ -28,11 +28,11 @@ The recorded held-out test results are:
 | Model | Accuracy | F1 Score |
 | --- | ---: | ---: |
 | Logistic Regression | 0.8055 | 0.5378 |
-| Neural Network | 0.8284 | 0.6251 |
+| Neural Network | 0.8276 | 0.6133 |
 
 Grid search selected `C=10` for logistic regression, with a best cross-validation F1 score of `0.5453`.
 
-The neural network performed better on both reported metrics, but logistic regression remains easier to explain and maintain. The notebook recommends further tuning of logistic regression before deployment, including class weighting and threshold tuning.
+The neural network performed better on both reported metrics, but required 63.33 seconds to train and showed mild overfitting after approximately 60 epochs. Logistic regression remains easier to explain and maintain, so the notebook recommends further tuning it before deployment, including class weighting and threshold tuning.
 
 ## Running the Notebook
 
